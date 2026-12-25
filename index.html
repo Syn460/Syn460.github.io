@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f1923">
+  <meta name="description" content="Sayan Naskar - Offensive Security Analyst specialising in web application, API and Active Directory penetration testing.">
+  <title>Sayan Naskar — Offensive Security Analyst</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M0 0h32v24l-8 8H0z' fill='%23ff4655'/%3E%3Cpath d='M14 9.5H7.5L5.5 11.75L7.5 14H12L14 16.25L12 18.5H5.5' fill='none' stroke='%23ece8e1' stroke-width='2.4' stroke-linecap='square' stroke-linejoin='miter'/%3E%3Cpath d='M18.5 22.5V9.5L26.5 22.5V9.5' fill='none' stroke='%23ece8e1' stroke-width='2.4' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">skip to content</a>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="nav__logo" href="#top" aria-label="Sayan Naskar - home">
+        <span class="nav__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 9.5H7.5L5.5 11.75L7.5 14H12L14 16.25L12 18.5H5.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+            <path d="M18.5 22.5V9.5L26.5 22.5V9.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+        </span>
+        <span class="nav__name"><strong>SAYAN NASKAR</strong><em>Offensive Security</em></span>
+      </a>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about">profile</a>
+        <a href="#live">live</a>
+        <a href="#skills">loadout</a>
+        <a href="#experience">experience</a>
+        <a href="#certs">certs</a>
+        <a href="#proof">proof</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__cta" href="#contact">contact</a>
+        <button class="term-btn" type="button" data-term-open aria-label="Open interactive terminal">&gt;_</button>
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top">
+      <canvas class="hero__canvas" id="matrix" aria-hidden="true"></canvas>
+      <div class="hero__glyphs" aria-hidden="true"></div>
+      <span class="hero__slash" aria-hidden="true"></span>
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="hero__kicker"><span class="hero__tag">Agent file // 001</span> Kolkata, India <i>/</i> Open to roles</p>
+          <h1 class="hero__name">
+            <span class="hero__line">I break</span>
+            <span class="hero__line hero__line--red">systems</span>
+            <span class="hero__line hero__line--outline">before attackers do.</span>
+          </h1>
+          <p class="hero__role">Offensive Security Analyst <b>//</b> <i>VAPT</i> <b>//</b> <i>Red Team</i></p>
+          <p class="hero__lede">
+            I find the flaws in web apps, APIs and Active Directory before real adversaries do,
+            then turn them into reports teams can act on. Certified in CEH, CRTA, WEB-RTA,
+            API-RTA and AZ-900. Currently chasing CPTS.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#contact">Hire me <span class="btn__glyph">↗</span></a>
+            <a class="btn btn--ghost" href="#experience">Explore the work <span class="btn__glyph">↘</span></a>
+          </div>
+          <div class="hero__signal" aria-hidden="true">
+            <span><i class="dot"></i> status: <b>online</b></span>
+            <span>clearance: <b class="t-red">red team</b></span>
+            <span>latency: <b data-latency>12ms</b></span>
+          </div>
+        </div>
+
+        <div class="hero__art reveal">
+          <div class="dossier" data-tilt>
+            <div class="dossier__top">
+              <span class="dossier__id"><i aria-hidden="true"></i> sn // agent_profile</span>
+              <span class="dossier__status"><i aria-hidden="true"></i> ready</span>
+            </div>
+            <div class="dossier__stage">
+              <span class="dossier__corner dossier__corner--tl" aria-hidden="true"></span>
+              <span class="dossier__corner dossier__corner--tr" aria-hidden="true"></span>
+              <span class="dossier__corner dossier__corner--bl" aria-hidden="true"></span>
+              <span class="dossier__corner dossier__corner--br" aria-hidden="true"></span>
+              <span class="dossier__band" aria-hidden="true"></span>
+              <div class="dossier__reticle" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="dossier__emblem" aria-hidden="true">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M14 9.5H7.5L5.5 11.75L7.5 14H12L14 16.25L12 18.5H5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+                  <path d="M18.5 22.5V9.5L26.5 22.5V9.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+                </svg>
+              </div>
+              <span class="dossier__chip dossier__chip--a">VAPT</span>
+              <span class="dossier__chip dossier__chip--b">RED TEAM</span>
+              <span class="dossier__chip dossier__chip--c">ACTIVE DIRECTORY</span>
+              <span class="dossier__coords">22.57° N / 88.36° E</span>
+            </div>
+            <div class="dossier__role">
+              <span>role</span><strong>Offensive Security Analyst</strong>
+            </div>
+            <div class="dossier__metrics">
+              <div><span>focus</span><strong>Web · API · AD</strong></div>
+              <div><span>HTB S10</span><strong>#1189</strong></div>
+              <div><span>TryHackMe</span><strong>Top 3%</strong></div>
+            </div>
+          </div>
+          <ul class="hero__tags" aria-label="Certifications">
+            <li>CEH</li>
+            <li class="is-red">CRTA</li>
+            <li>WEB-RTA</li>
+            <li class="is-red">API-RTA</li>
+            <li>AZ-900</li>
+          </ul>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#about" aria-label="Scroll to about"><span>scroll</span><i></i></a>
+    </section>
+
+    <!-- ================= TICKER ================= -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <div class="ticker__group">
+          <span>Web App Pentesting</span><b>//</b><span class="is-red">API Security</span><b>//</b><span>Active Directory</span><b>//</b><span class="is-red">VAPT</span><b>//</b><span>Red Teaming</span><b>//</b><span class="is-red">Cloud Security</span><b>//</b><span>Hack The Box</span><b>//</b><span class="is-red">Offensive Security</span><b>//</b>
+        </div>
+        <div class="ticker__group">
+          <span>Web App Pentesting</span><b>//</b><span class="is-red">API Security</span><b>//</b><span>Active Directory</span><b>//</b><span class="is-red">VAPT</span><b>//</b><span>Red Teaming</span><b>//</b><span class="is-red">Cloud Security</span><b>//</b><span>Hack The Box</span><b>//</b><span class="is-red">Offensive Security</span><b>//</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= LIVE OPS ================= -->
+    <section class="section section--light" id="live">
+      <div class="container">
+        <div class="sec-head reveal" data-num="00">
+          <p class="sec-tag">00 // live_ops</p>
+          <h2>Signal in real time</h2>
+        </div>
+        <div class="ops">
+          <div class="window ops__term reveal">
+            <div class="window__bar">
+              <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="window__title">guest@sayan: ~</span>
+              <span class="window__hint">zsh</span>
+            </div>
+            <div class="window__body" data-term-body role="log" aria-label="Terminal introduction"></div>
+          </div>
+          <div class="ops__side">
+            <div class="panel radar-panel reveal">
+              <div class="panel__head">
+                <span>radar // sweep</span>
+                <span class="live-pill"><i></i>live</span>
+              </div>
+              <div class="radar-wrap">
+                <canvas id="radar" aria-hidden="true"></canvas>
+                <div class="radar-meta" aria-hidden="true">
+                  <span>range 10km</span>
+                  <span class="t-red">threat: low</span>
+                </div>
+              </div>
+            </div>
+            <div class="panel feed-panel reveal">
+              <div class="panel__head">
+                <span>event_stream.log</span>
+                <span class="panel__blink">▲</span>
+              </div>
+              <ul class="feed" data-feed aria-hidden="true"></ul>
+            </div>
+          </div>
+        </div>
+        <div class="telemetry reveal" aria-hidden="true">
+          <div class="meter" data-meter data-min="72" data-max="96">
+            <div class="meter__head"><span>recon</span><b>0%</b></div>
+            <div class="meter__track"><i class="meter__fill meter__fill--green"></i></div>
+          </div>
+          <div class="meter" data-meter data-min="35" data-max="85">
+            <div class="meter__head"><span>exploit</span><b>0%</b></div>
+            <div class="meter__track"><i class="meter__fill meter__fill--red"></i></div>
+          </div>
+          <div class="meter" data-meter data-min="55" data-max="90">
+            <div class="meter__head"><span>active directory</span><b>0%</b></div>
+            <div class="meter__track"><i class="meter__fill meter__fill--green"></i></div>
+          </div>
+          <div class="meter" data-meter data-min="60" data-max="94">
+            <div class="meter__head"><span>reporting</span><b>0%</b></div>
+            <div class="meter__track"><i class="meter__fill meter__fill--red"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="sec-head reveal" data-num="01">
+          <p class="sec-tag">01 // about</p>
+          <h2>Operator profile</h2>
+        </div>
+        <div class="about">
+          <div class="about__text reveal">
+            <p>
+              I'm Sayan Naskar, an Offensive Security Analyst based in Kolkata. I spend my days in
+              Burp Suite and my nights in a Hack The Box lab, testing web apps, APIs, networks and
+              Active Directory the way an attacker would, then translating what I find into reports
+              clients can actually act on.
+            </p>
+            <p>
+              I've run client engagements end to end, from scoping and kickoff to on-site testing in
+              live production environments and findings walkthroughs. I've led junior analysts through
+              methodology and report reviews, cleared the CERT-In empanelment practical exams, and
+              represented my company during an STQC WAPT audit.
+            </p>
+            <p class="about__note">Offense with receipts. Every finding validated, rated and remediated.</p>
+          </div>
+          <div class="stats">
+            <div class="stat reveal">
+              <span class="stat__num" data-count="5" data-pad="2">05</span>
+              <span class="stat__label">Certifications held</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num stat__num--red" data-count="3" data-prefix="Top " data-suffix="%">Top 3%</span>
+              <span class="stat__label">TryHackMe global rank</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num" data-count="1189" data-prefix="#">#1189</span>
+              <span class="stat__label">HTB Season 10 · of 12,294</span>
+            </div>
+            <div class="stat reveal">
+              <span class="stat__num stat__num--red" data-count="2" data-pad="02">02</span>
+              <span class="stat__label">HTB Pro Labs cleared</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section section--light" id="skills">
+      <div class="container">
+        <div class="sec-head reveal" data-num="02">
+          <p class="sec-tag">02 // combat_loadout</p>
+          <h2>What I attack with</h2>
+        </div>
+        <div class="skills">
+          <article class="skill-card reveal">
+            <header><span class="skill-card__idx">01</span><h3>Web Application</h3></header>
+            <ul class="chips">
+              <li>OWASP Top 10</li><li>SQL Injection</li><li>XSS</li><li>CSRF</li><li>SSRF</li><li>IDOR</li><li>File Upload</li><li>Auth &amp; Session Testing</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--red reveal">
+            <header><span class="skill-card__idx">02</span><h3>API Security</h3></header>
+            <ul class="chips">
+              <li>OWASP API Top 10</li><li>REST API Testing</li><li>AuthN &amp; AuthZ Testing</li><li>Business Logic Testing</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <header><span class="skill-card__idx">03</span><h3>Active Directory</h3></header>
+            <ul class="chips">
+              <li>BloodHound</li><li>Kerberoasting</li><li>ACL Abuse</li><li>Privilege Escalation</li><li>Lateral Movement</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--red reveal">
+            <header><span class="skill-card__idx">04</span><h3>Network &amp; Infrastructure</h3></header>
+            <ul class="chips">
+              <li>VAPT</li><li>Service Enumeration</li><li>SMB</li><li>RDP</li><li>Vulnerability Validation</li>
+            </ul>
+          </article>
+          <article class="skill-card reveal">
+            <header><span class="skill-card__idx">05</span><h3>Offensive Tooling</h3></header>
+            <ul class="chips">
+              <li>Burp Suite</li><li>Nmap</li><li>Nessus</li><li>Nipper</li><li>Metasploit</li><li>CrackMapExec</li><li>Impacket</li><li>Wireshark</li>
+            </ul>
+          </article>
+          <article class="skill-card skill-card--red reveal">
+            <header><span class="skill-card__idx">06</span><h3>Platforms &amp; Method</h3></header>
+            <ul class="chips">
+              <li>Kali Linux</li><li>Windows</li><li>Azure (AZ-900)</li><li>PTES</li><li>OWASP Testing Guide</li><li>Security Reporting</li><li>Hack The Box</li><li>TryHackMe</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="sec-head reveal" data-num="03">
+          <p class="sec-tag">03 // field_record</p>
+          <h2>Where I've operated</h2>
+        </div>
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <p class="tl-item__date">Aug 2026 – Present <span class="tl-item__badge">current</span></p>
+            <h3>Offensive Security Analyst</h3>
+            <p class="tl-item__org">Prime Infoserv Pvt. Ltd. · Kolkata, West Bengal</p>
+            <ul>
+              <li>Managed client engagements end-to-end, coordinating scope, timelines and findings walkthroughs with client stakeholders.</li>
+              <li>Performed on-site security assessments at client locations, conducting penetration testing within live production environments.</li>
+              <li>Led and mentored junior analysts: task assignment, review of findings and reports, guidance on testing methodology.</li>
+            </ul>
+          </li>
+          <li class="tl-item tl-item--red reveal">
+            <p class="tl-item__date">Dec 2025 – Jul 2026</p>
+            <h3>Junior Cybersecurity Analyst (VAPT)</h3>
+            <p class="tl-item__org">Prime Infoserv Pvt. Ltd. · Kolkata, West Bengal</p>
+            <ul>
+              <li>Conducted web and network penetration testing across client environments, identifying and validating vulnerabilities aligned with OWASP Top 10.</li>
+              <li>Performed in-depth manual testing with Burp Suite and Nmap to uncover issues missed by automated scanners.</li>
+              <li>Used Nessus for automated vulnerability scanning, analysis and risk prioritization, then correlated results with manual findings to reduce false positives.</li>
+              <li>Prepared detailed VAPT reports with remediation guidance and risk ratings.</li>
+              <li>Compromised and completed both the online and offline CERT-In Empanelment practical examination environments.</li>
+              <li>Represented the organization during the STQC Web Application Penetration Testing audit, supporting technical discussions, assessment reviews and compliance validation.</li>
+            </ul>
+          </li>
+          <li class="tl-item reveal">
+            <p class="tl-item__date">Jul 2025 – Nov 2025</p>
+            <h3>Cybersecurity Analyst Intern (VAPT)</h3>
+            <p class="tl-item__org">Prime Infoserv Pvt. Ltd. · Kolkata, West Bengal</p>
+            <ul>
+              <li>Assisted in vulnerability assessment and penetration testing of web and network applications.</li>
+              <li>Conducted security audits under the guidance of senior mentors.</li>
+              <li>Documented findings and prepared detailed VAPT reports for clients.</li>
+            </ul>
+          </li>
+          <li class="tl-item tl-item--red reveal">
+            <p class="tl-item__date">Feb 2025 – Mar 2025</p>
+            <h3>Cybersecurity Intern</h3>
+            <p class="tl-item__org">Hacktify Cyber Security · Mumbai, Maharashtra</p>
+            <ul>
+              <li>Gained hands-on experience in web penetration testing methodologies.</li>
+              <li>Exploited common vulnerabilities such as SQLi, HTMLi, XSS, CSRF, CORS and IDOR in simulated environments.</li>
+            </ul>
+          </li>
+          <li class="tl-item reveal">
+            <p class="tl-item__date">Oct 2024 – Jan 2025</p>
+            <h3>Penetration Tester Intern</h3>
+            <p class="tl-item__org">TCR Security · Jaipur, Rajasthan</p>
+            <ul>
+              <li>Performed enumeration and exploitation in Active Directory environments.</li>
+              <li>Developed skills in privilege escalation on both Windows and Linux systems.</li>
+            </ul>
+          </li>
+          <li class="tl-item tl-item--muted reveal">
+            <p class="tl-item__date">Aug 2021 – Jul 2025</p>
+            <h3>Technical Officer</h3>
+            <p class="tl-item__org">Santoshpur Agantuk · Kolkata, West Bengal</p>
+            <ul>
+              <li>Completed the West Bengal Government's Swawlamban Scheme project while serving as Project Coordinator.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= CERTS ================= -->
+    <section class="section section--light" id="certs">
+      <div class="container">
+        <div class="sec-head reveal" data-num="04">
+          <p class="sec-tag">04 // certifications</p>
+          <h2>Paper trail</h2>
+        </div>
+        <div class="certs">
+          <article class="cert reveal">
+            <div class="cert__top"><span>EC-Council</span><span>Jun 2025</span></div>
+            <h3>CEH</h3>
+            <p>Certified Ethical Hacker</p>
+            <span class="cert__stamp">verified</span>
+          </article>
+          <article class="cert cert--red reveal">
+            <div class="cert__top"><span>Cyberwarfare Labs</span><span>Dec 2025</span></div>
+            <h3>CRTA</h3>
+            <p>Certified Red Team Analyst</p>
+            <span class="cert__stamp">verified</span>
+          </article>
+          <article class="cert reveal">
+            <div class="cert__top"><span>Cyberwarfare Labs</span><span>May 2026</span></div>
+            <h3>WEB-RTA</h3>
+            <p>Certified Web Red Team Analyst</p>
+            <span class="cert__stamp">verified</span>
+          </article>
+          <article class="cert cert--red reveal">
+            <div class="cert__top"><span>Cyberwarfare Labs</span><span>Jul 2026</span></div>
+            <h3>API-RTA</h3>
+            <p>Certified API Red Team Analyst</p>
+            <span class="cert__stamp">verified</span>
+          </article>
+          <article class="cert reveal">
+            <div class="cert__top"><span>Microsoft</span><span>Sep 2026</span></div>
+            <h3>AZ-900</h3>
+            <p>Microsoft Certified: Azure Fundamentals</p>
+            <span class="cert__stamp">verified</span>
+          </article>
+          <article class="cert cert--progress reveal">
+            <div class="cert__top"><span>Hack The Box</span><span>In progress</span></div>
+            <h3>CPTS</h3>
+            <p>Certified Penetration Testing Specialist</p>
+            <span class="cert__stamp">loading…</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROOF ================= -->
+    <section class="section" id="proof">
+      <div class="container">
+        <div class="sec-head reveal" data-num="05">
+          <p class="sec-tag">05 // labs &amp; honors</p>
+          <h2>Proof of work</h2>
+        </div>
+        <div class="proof">
+          <div class="proof__labs">
+            <article class="lab reveal">
+              <p class="lab__tag">Hack The Box · Mini Pro Lab</p>
+              <h3>Mythical</h3>
+              <p>Active Directory attacks and lateral movement using a C2 framework.</p>
+            </article>
+            <article class="lab lab--red reveal">
+              <p class="lab__tag">Hack The Box · Pro Lab</p>
+              <h3>Dante</h3>
+              <p>Network pivoting, Linux and Windows exploitation, and privilege escalation across multiple subnets.</p>
+            </article>
+          </div>
+          <ul class="honors">
+            <li class="reveal">
+              <span class="honors__glyph">★</span>
+              <div><strong>Star Performer</strong><p>Prime Infoserv Pvt. Ltd. · outstanding performance and contributions.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="honors__glyph honors__glyph--red">#</span>
+              <div><strong>HTB Season 10</strong><p>Ranked #1189 among 12,294 players, Holo Tier on Hack The Box.</p></div>
+            </li>
+            <li class="reveal">
+              <span class="honors__glyph">%</span>
+              <div><strong>TryHackMe</strong><p>Ranked top 3% globally.</p></div>
+            </li>
+          </ul>
+        </div>
+        <div class="edu reveal">
+          <p class="sec-tag">education</p>
+          <p><strong>B.Com (Honours)</strong> · University of Calcutta · 2017 – 2020</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div class="reveal">
+          <p class="sec-tag sec-tag--red">06 // contact</p>
+          <h2 class="contact__title">Let's break<br>something<span>.</span></h2>
+          <p class="contact__lede">Got an app that needs a beating, a team that needs a red-teamer, or just want to talk shop? My inbox is open.</p>
+          <button class="btn btn--solid btn--contact" type="button" data-term-open>Open terminal <span class="btn__glyph">&gt;_</span></button>
+        </div>
+        <address class="contact__card reveal">
+          <a href="mailto:460sayan@gmail.com"><span>email</span><strong>460sayan@gmail.com</strong></a>
+          <a href="tel:+918910341652"><span>phone</span><strong>+91 8910341652</strong></a>
+          <a href="https://www.linkedin.com/in/sayan-naskar-a07374234/" target="_blank" rel="noopener"><span>linkedin</span><strong>/in/sayan-naskar</strong></a>
+          <a href="https://app.hackthebox.com/users/1421844" target="_blank" rel="noopener"><span>hack the box</span><strong>@1421844</strong></a>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span data-year>2026</span> Sayan Naskar</p>
+      <p class="footer__note">Hand-built. No template. <span class="footer__cursor">_</span></p>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE TERMINAL ================= -->
+  <div class="term-overlay" id="termOverlay" hidden>
+    <div class="term-panel" role="dialog" aria-modal="true" aria-label="Interactive terminal">
+      <div class="window__bar">
+        <span class="window__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window__title">guest@sayan: ~/portfolio</span>
+        <button class="term-panel__close" type="button" data-term-close>esc</button>
+      </div>
+      <div class="term-panel__body" data-term-log></div>
+      <form class="term-panel__form" data-term-form>
+        <label class="term-panel__prompt" for="termInput">guest@sayan:~$</label>
+        <input id="termInput" class="term-panel__input" data-term-input type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command input">
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
