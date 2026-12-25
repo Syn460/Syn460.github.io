@@ -2,6 +2,8 @@
 
 A hand-built, single-page portfolio for Sayan Naskar (Offensive Security Analyst) with a tactical "agent dossier" design: deep ink navy, warm paper, signal red blocks and mint live-telemetry accents. Barlow Condensed display type (heavy italics, outlined lines, angular clipped corners), Barlow body copy and JetBrains Mono labels. All visuals, the SN monogram and the hero dossier are original - the tactical-shooter look is inspiration only, with no third-party logos or artwork. No frameworks and no build step.
 
+Live site: <https://syn460.github.io/>
+
 ## Files
 
 | File | Purpose |
