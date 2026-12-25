@@ -713,10 +713,6 @@ main {
   text-transform: uppercase;
   color: var(--text-dim);
 }
-.hero__kicker i {
-  font-style: normal;
-  color: var(--red);
-}
 .hero__tag {
   padding: 5px 11px 5px 10px;
   background: var(--red);
