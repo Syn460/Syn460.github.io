@@ -11,6 +11,7 @@ Live site: <https://syn460.github.io/>
 | `index.html` | Section markup and all content (includes the inline SVG SN monogram) |
 | `styles.css` | Design tokens, light/dark section rhythm, layout, animations, responsive rules |
 | `script.js` | Digital rain, radar, event feed, meters, counters, card spotlight, dossier tilt, typing, nav, terminal |
+| `assets/sayan.webp` | Portrait shown in the hero dossier |
 
 ## Run locally
 
@@ -41,7 +42,7 @@ Then visit `http://localhost:8080`.
 
 ## Deploy
 
-Any static host works: GitHub Pages, Netlify, Vercel, Cloudflare Pages. Upload `index.html`, `styles.css` and `script.js` as-is.
+Any static host works: GitHub Pages, Netlify, Vercel, Cloudflare Pages. Upload `index.html`, `styles.css`, `script.js` and the `assets/` folder as-is.
 
 ## Customize
 
