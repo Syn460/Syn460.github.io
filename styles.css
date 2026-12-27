@@ -889,10 +889,10 @@ main {
 
 .dossier__stage {
   position: relative;
-  height: 304px;
+  height: 410px;
   overflow: hidden;
   background:
-    radial-gradient(circle at 50% 47%, rgba(255, 70, 85, 0.17), transparent 56%),
+    radial-gradient(circle at 50% 50%, rgba(255, 70, 85, 0.17), transparent 56%),
     linear-gradient(rgba(236, 232, 225, 0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(236, 232, 225, 0.05) 1px, transparent 1px);
   background-size: auto, 32px 32px, 32px 32px;
@@ -955,10 +955,10 @@ main {
 .dossier__reticle {
   position: absolute;
   left: 50%;
-  top: 47%;
+  top: 50%;
   z-index: 1;
-  width: 232px;
-  height: 232px;
+  width: 340px;
+  height: 340px;
   transform: translate(-50%, -50%);
   animation: reticleSpin 48s linear infinite;
   pointer-events: none;
@@ -990,27 +990,30 @@ main {
 .dossier__emblem {
   position: absolute;
   left: 50%;
-  top: 47%;
+  top: 50%;
   z-index: 2;
-  width: 148px;
-  height: 164px;
+  width: 216px;
+  height: 318px;
   display: grid;
   place-items: center;
+  overflow: hidden;
   color: var(--cream);
-  background: linear-gradient(160deg, #1f3749 0%, #0d1924 100%);
-  clip-path: polygon(0 0, 100% 0, 100% 76%, 76% 100%, 0 100%);
+  background:
+    radial-gradient(circle at 50% 30%, rgba(255, 70, 85, 0.2), transparent 58%),
+    linear-gradient(160deg, #1f3749 0%, #0d1924 100%);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 22px), calc(100% - 22px) 100%, 0 100%);
   box-shadow: inset 0 0 0 1px rgba(236, 232, 225, 0.28);
   transform: translate(-50%, -50%);
-  filter: drop-shadow(8px 8px 0 rgba(255, 70, 85, 0.22));
+  filter: drop-shadow(10px 10px 0 rgba(255, 70, 85, 0.22));
 }
 .dossier__emblem::before {
   content: "";
   position: absolute;
   z-index: 2;
-  top: -8px;
-  left: -8px;
-  width: 34px;
-  height: 34px;
+  top: 2px;
+  left: 2px;
+  width: 38px;
+  height: 38px;
   border-top: 3px solid var(--red);
   border-left: 3px solid var(--red);
   pointer-events: none;
@@ -1028,8 +1031,8 @@ main {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: 50% 22%;
+  object-fit: contain;
+  object-position: center bottom;
   pointer-events: none;
   user-select: none;
 }
@@ -3149,15 +3152,15 @@ main {
     font-size: 8.5px;
   }
   .dossier__stage {
-    height: 276px;
+    height: 356px;
   }
   .dossier__reticle {
-    width: 204px;
-    height: 204px;
+    width: 292px;
+    height: 292px;
   }
   .dossier__emblem {
-    width: 130px;
-    height: 146px;
+    width: 184px;
+    height: 272px;
   }
   .dossier__chip {
     padding: 4px 7px;
